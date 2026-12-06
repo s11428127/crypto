@@ -1845,12 +1845,17 @@
    "t": 1796511939375,
    "equity": 93.42556254643729,
    "open": 0
+  },
+  {
+   "t": 1796529182732,
+   "equity": 93.42556254643729,
+   "open": 0
   }
  ],
  "feesPaid": 1.5386683737824478,
  "fundingPaid": 0.6315033615295395,
- "ticks": 296,
- "lastTick": 1796511939375,
+ "ticks": 297,
+ "lastTick": 1796529182732,
  "createdAt": 1790150941924,
  "notes": [
   {
@@ -2103,71 +2108,71 @@
  "positions": {},
  "status": {
   "BTCUSDT": {
-   "t": 1796511927586,
+   "t": 1796529170702,
    "type": "wait",
    "reason": "空頭中，但沒有反彈到 EMA20，不追空",
-   "lastBarT": 1796486400000,
+   "lastBarT": 1796500800000,
    "cooldownUntil": 1792742400000
   },
   "ETHUSDT": {
-   "t": 1796511928896,
+   "t": 1796529172045,
    "type": "wait",
    "reason": "空頭中，但沒有反彈到 EMA20，不追空",
-   "lastBarT": 1796486400000,
+   "lastBarT": 1796500800000,
    "cooldownUntil": 1791043200000
   },
   "SOLUSDT": {
-   "t": 1796511930208,
+   "t": 1796529173378,
    "type": "wait",
    "reason": "空頭中，但沒有反彈到 EMA20，不追空",
-   "lastBarT": 1796486400000,
+   "lastBarT": 1796500800000,
    "cooldownUntil": 1791417600000
   },
   "XRPUSDT": {
-   "t": 1796511931506,
+   "t": 1796529174712,
    "type": "wait",
    "reason": "空頭中，但沒有反彈到 EMA20，不追空",
-   "lastBarT": 1796486400000
+   "lastBarT": 1796500800000
   },
   "DOGEUSDT": {
-   "t": 1796511932807,
+   "t": 1796529176039,
    "type": "wait",
    "reason": "空頭中，但沒有反彈到 EMA20，不追空",
-   "lastBarT": 1796486400000
+   "lastBarT": 1796500800000
   },
   "ADAUSDT": {
-   "t": 1796511934111,
+   "t": 1796529177371,
    "type": "wait",
    "reason": "空頭中，但沒有反彈到 EMA20，不追空",
-   "lastBarT": 1796486400000,
+   "lastBarT": 1796500800000,
    "cooldownUntil": 1791043200000
   },
   "LINKUSDT": {
-   "t": 1796511935427,
+   "t": 1796529178708,
    "type": "wait",
    "reason": "空頭中，但沒有反彈到 EMA20，不追空",
-   "lastBarT": 1796486400000,
+   "lastBarT": 1796500800000,
    "cooldownUntil": 1790668800000
   },
   "AVAXUSDT": {
-   "t": 1796511936764,
+   "t": 1796529180034,
    "type": "wait",
    "reason": "空頭中，但沒有反彈到 EMA20，不追空",
-   "lastBarT": 1796486400000,
+   "lastBarT": 1796500800000,
    "cooldownUntil": 1791417600000
   },
   "LTCUSDT": {
-   "t": 1796511938065,
+   "t": 1796529181390,
    "type": "wait",
    "reason": "空頭中，但沒有反彈到 EMA20，不追空",
-   "lastBarT": 1796486400000,
+   "lastBarT": 1796500800000,
    "cooldownUntil": 1791086400000
   },
   "DOTUSDT": {
-   "t": 1796511939375,
+   "t": 1796529182731,
    "type": "wait",
    "reason": "空頭中，但沒有反彈到 EMA20，不追空",
-   "lastBarT": 1796486400000,
+   "lastBarT": 1796500800000,
    "cooldownUntil": 1791921600000
   }
  }
