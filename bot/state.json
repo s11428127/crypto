@@ -2180,12 +2180,17 @@
    "t": 1798419243850,
    "equity": 93.42556254643729,
    "open": 0
+  },
+  {
+   "t": 1798444643454,
+   "equity": 93.42556254643729,
+   "open": 0
   }
  ],
  "feesPaid": 1.5386683737824478,
  "fundingPaid": 0.6315033615295395,
- "ticks": 363,
- "lastTick": 1798419243850,
+ "ticks": 364,
+ "lastTick": 1798444643454,
  "createdAt": 1790150941924,
  "notes": [
   {
@@ -2438,71 +2443,71 @@
  "positions": {},
  "status": {
   "BTCUSDT": {
-   "t": 1798419231855,
+   "t": 1798444630911,
    "type": "wait",
    "reason": "日線空頭，4H 不是空頭排列，不做",
-   "lastBarT": 1798401600000,
+   "lastBarT": 1798416000000,
    "cooldownUntil": 1792742400000
   },
   "ETHUSDT": {
-   "t": 1798419233189,
+   "t": 1798444632309,
    "type": "wait",
    "reason": "日線空頭，4H 不是空頭排列，不做",
-   "lastBarT": 1798401600000,
+   "lastBarT": 1798416000000,
    "cooldownUntil": 1791043200000
   },
   "SOLUSDT": {
-   "t": 1798419234509,
+   "t": 1798444633692,
    "type": "wait",
    "reason": "日線空頭，4H 不是空頭排列，不做",
-   "lastBarT": 1798401600000,
+   "lastBarT": 1798416000000,
    "cooldownUntil": 1791417600000
   },
   "XRPUSDT": {
-   "t": 1798419235836,
+   "t": 1798444635089,
    "type": "wait",
    "reason": "日線空頭，4H 不是空頭排列，不做",
-   "lastBarT": 1798401600000
+   "lastBarT": 1798416000000
   },
   "DOGEUSDT": {
-   "t": 1798419237171,
+   "t": 1798444636482,
    "type": "wait",
    "reason": "日線空頭，4H 不是空頭排列，不做",
-   "lastBarT": 1798401600000
+   "lastBarT": 1798416000000
   },
   "ADAUSDT": {
-   "t": 1798419238498,
+   "t": 1798444637859,
    "type": "wait",
    "reason": "離 EMA20 太遠，不追空",
-   "lastBarT": 1798401600000,
+   "lastBarT": 1798416000000,
    "cooldownUntil": 1791043200000
   },
   "LINKUSDT": {
-   "t": 1798419239834,
+   "t": 1798444639262,
    "type": "wait",
    "reason": "日線空頭，4H 不是空頭排列，不做",
-   "lastBarT": 1798401600000,
+   "lastBarT": 1798416000000,
    "cooldownUntil": 1790668800000
   },
   "AVAXUSDT": {
-   "t": 1798419241170,
+   "t": 1798444640662,
    "type": "wait",
    "reason": "離 EMA20 太遠，不追空",
-   "lastBarT": 1798401600000,
+   "lastBarT": 1798416000000,
    "cooldownUntil": 1791417600000
   },
   "LTCUSDT": {
-   "t": 1798419242509,
+   "t": 1798444642056,
    "type": "wait",
    "reason": "日線空頭，4H 不是空頭排列，不做",
-   "lastBarT": 1798401600000,
+   "lastBarT": 1798416000000,
    "cooldownUntil": 1791086400000
   },
   "DOTUSDT": {
-   "t": 1798419243849,
+   "t": 1798444643454,
    "type": "wait",
    "reason": "離 EMA20 太遠，不追空",
-   "lastBarT": 1798401600000,
+   "lastBarT": 1798416000000,
    "cooldownUntil": 1791921600000
   }
  }
